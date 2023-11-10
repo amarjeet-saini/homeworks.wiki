@@ -1,7 +1,7 @@
 ```
 Author: amarjeet-saini
 Branch: homework2
-Commit: 82110acbee68412e02996583d85aef31406da877
+Commit: 98d3d616f368c3a6676c072ed645f31ab9131792
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -10,28 +10,51 @@ Commit: 82110acbee68412e02996583d85aef31406da877
 |  | Copy of the example (fill me) | Ls output test | ✅ |
 | Homework 1 | Print hello world | Build binary | ✅ |
 |  |  | Output is correct | ✅ |
-| Homework 2 | Fortune teller | Build binary | ❌ |
+| Homework 2 | Fortune teller | Build binary | ✅ |
+|  |  | Fortune telling checks out for you in spring | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 2 | Fortune teller | Build binary</b></summary>
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
 
 
-**`Status code`** 1
+**`Status code`** 13
 
-**`stderr`**
-```css
-fortune_teller.cpp: In function ‘int main()’:
-fortune_teller.cpp:13:14: error: ‘unordered_map’ in namespace ‘std’ does not name a template type
-   13 |   const std::unordered_map<string, string> nouns{pair{"spring", "STL guru"},
-      |              ^~~~~~~~~~~~~
-fortune_teller.cpp:4:1: note: ‘std::unordered_map’ is defined in header ‘<unordered_map>’; did you forget to ‘#include <unordered_map>’?
-    3 | #include <array>
-  +++ |+#include <unordered_map>
-    4 | 
-fortune_teller.cpp:31:69: error: ‘nouns’ was not declared in this scope
-   31 |   cout << name << ", the " << adjectives[name.size() % 2] << " " << nouns.at(season) << " that " << end[name.size() % 3] << endl;
-      |                                                                     ^~~~~
+**`Input`**
+```
+echo You spring fearless clever | ./fortune_teller
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,7 +1,9 @@
+
+ Welcome to the fortune teller program!
+-Please enter your name: 
++Please enter your name:
+ Please enter the time of year when you were born:
+ (pick from 'spring', 'summer', 'autumn', 'winter')
+ Please enter an adjective:
+ Please enter another adjective:
++
++Here is your description:
+ You, the clever STL guru that eats UB for breakfast
+
+```
+
+**`stdout`**
+```
+Welcome to the fortune teller program!
+Please enter your name: 
+Please enter the time of year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective:
+Please enter another adjective:
+You, the clever STL guru that eats UB for breakfast
 
 ```
 
