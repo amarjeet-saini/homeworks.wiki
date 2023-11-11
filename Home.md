@@ -1,7 +1,7 @@
 ```
 Author: amarjeet-saini
-Branch: homework2
-Commit: df6fcd9576730876f110f8e9cdb58e87481e0872
+Branch: homework_3
+Commit: 55a54877cb69df24e44b202da8c9b7773f8415a6
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,5 +13,8 @@ Commit: df6fcd9576730876f110f8e9cdb58e87481e0872
 | Homework 2 | Fortune teller | Build binary | ✅ |
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
+| Homework 3 | Guessing game | Build binary | ✅ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
