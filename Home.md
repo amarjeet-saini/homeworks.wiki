@@ -1,7 +1,7 @@
 ```
 Author: amarjeet-saini
 Branch: homework_4
-Commit: cdb141ba7418fa96aa9d9cf28872dfa557535042
+Commit: fbebfdb2c4b4bb785311593f0048603cbc24cc5d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -72,20 +72,18 @@ echo "hello world" | ./build/examples/split_strings
 
 @@ -1,3 +1,3 @@
 
--Example program that splits strings
--Please enter a sting: 
--'hello' 'world'
-+Example program that splits strings.
+ Example program that splits strings.
+-Please enter a sting:
 +Please enter a string:
-+Your split string: 'hello' 'world'
+ Your split string: 'hello' 'world'
 
 ```
 
 **`stdout`**
 ```
-Example program that splits strings
-Please enter a sting: 
-'hello' 'world' 
+Example program that splits strings.
+Please enter a sting:
+Your split string: 'hello' 'world' 
 
 ```
 
